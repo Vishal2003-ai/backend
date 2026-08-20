@@ -5,7 +5,7 @@ const express = require('express');
 const app = express();
 //const port = 3000;
 
-const githubData = 
+const githubData = "hello world this is a github data"
 
 app.get('/', (req, res) => {
   res.send('Hello World!');
